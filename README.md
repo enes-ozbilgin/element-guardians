@@ -102,10 +102,6 @@ The EditMode suite has 1148 tests: combat rules, the element matrix, prediction,
 
 Advisor: Dr. Göksel Biricik (Asst. Prof.), Yıldız Technical University, Department of Computer Engineering. Graduation project.
 
-## Use of AI tools
-
-Generative AI assistants were used while developing this project's code, tests, asset scripts and documentation.
-
 ## License
 
 The project's own code and assets are under the [MIT License](LICENSE). Third-party parts keep their own licences, including [FishNet](ElementGuardians/Assets/FishNet/LICENSE.txt), the fonts (SIL OFL) and CC0 icons and audio; all are listed in [`docs/ASSETS.md`](docs/ASSETS.md).
