@@ -1,0 +1,117 @@
+ELEMENT MUHAFIZLARI 1.2.1
+=========================
+
+(English below.)
+
+ÇALIŞTIRMA
+- Zip'i bir klasöre açın ve ElementGuardians\ElementGuardians.exe dosyasına çift tıklayın. Kurulum, yönetici hakkı ya da başka bir dosya gerekmez.
+- Windows "Windows bilgisayarınızı korudu" (SmartScreen) derse: "Daha fazla bilgi" → "Yine de çalıştır". Exe imzalı olmadığı için bu uyarı çıkabilir.
+- Sistem: Windows 10/11 64 bit, en az 8 GB RAM, 2 GB ekran kartı. Yavaşsa Ayarlar → Görüntü → Kalite: Düşük.
+
+TEK OYUNCULU
+- Ana menü → Tek Oyunculu. Oyun kendi sunucusunu arka planda açar; ikinci oyuncunun yerini AI müttefik alır.
+- İlerleme, ana menüde yazdığınız oyuncu adıyla kaydedilir. "Devam Et" kaldığınız yerden, "Yeni Oyun" baştan başlatır.
+
+İKİ OYUNCU (AYNI AĞDA)
+- Kuran: Çok Oyunculu → Oyun Kur. Lobide arkadaşınızın yazacağı adres görünür (ör. 192.168.1.20:7770).
+- Katılan: Çok Oyunculu → Oyuna Katıl → adresi yazın → Bağlan.
+- İkiniz de element seçip Hazır deyin; bölümü ikinizden biri seçer.
+- Farklı evlerdeyseniz: aşağıdaki İNTERNETTEN OYNAMAK bölümü.
+
+İNTERNETTEN OYNAMAK (playit.gg)
+- Oyunu kuran, ücretsiz playit.gg tüneliyle bilgisayarını internetten ulaşılır yapar. Kart, modemde port açmak, VPN ya da güvenlik duvarı izni gerekmez. Arkadaşınız hesap açmaz, yalnız adresi yazar.
+- 1–5. adımlar bir kez yapılır; sonraki oyunlarda 6. adımdan başlayın.
+1. Kuran: playit.gg'den Windows uygulamasını indirip kurun. Beklenen: playit açılır ve hesaba bağlanmak için tarayıcıda bir sayfa açar (açmazsa uygulamadaki bağlantıya tıklayın).
+2. Tarayıcıda e-postanızla ücretsiz hesap açın ve uygulamayı hesaba bağlayın. Beklenen: kart ya da okul bilgisi istenmez; uygulama hesabınıza bağlandığını gösterir.
+3. E-postanıza gelen doğrulama bağlantısına tıklayın. Beklenen: hesap doğrulanır, tünel eklenebilir.
+4. Uygulamada "Add a tunnel": tür UDP, port 7770. Konum seçmek (Premium) gerekmez. Beklenen: tünel listede "Forwards to this computer, port 7770" yazar.
+5. Tünelin adresini kopyalayıp arkadaşınıza gönderin: bir ad (ör. ornek-ad.ply.gg:12345) ya da IP:port (ör. 203.0.113.7:12345); ikisi de çalışır. Beklenen: adres arkadaşınızda. Adresi başkasıyla paylaşmayın: oyun kuruluyken onu bilen bağlanmayı deneyebilir.
+6. Kuran: Çok Oyunculu → Oyun Kur. Beklenen: lobi açılır, lobideki adresler :7770 ile biter (tünel 7770'e iletir; başka bir port görünürse 7770'i kullanan programı kapatıp yeniden kurun). Bu adresler yalnız aynı ağ içindir; arkadaşınız tünelin adresini yazar.
+7. Katılan: Çok Oyunculu → Oyuna Katıl → tünelin adresini yazın → Bağlan. Beklenen: birkaç saniyede lobiye girer, iki ekranda da iki oyuncu görünür.
+8. Bitince oyunu kapatın. playit penceresi kapansa da tünel arka planda açık kalır; bir dahaki oyunda 6. adımdan başlayın. Beklenen: oyun kapalıyken adrese bağlanan "Sunucuya bağlanılamadı" görür; tek oyunculu oyununuza tünelden ulaşılamaz.
+- Tünel çalışmazsa B planı: Radmin VPN, Tailscale ya da ZeroTier gibi bir sanal LAN aracı; onun verdiği adresi yazın.
+
+GÜVENLİK DUVARI
+- Oyun kurulurken Windows izin sorarsa "İzin ver"i seçin (özel ağ yeterli).
+- Oyun Kur ekranı güvenlik duvarında engel görürse uyarır; "İzin ekle" düğmesi yönetici onayıyla gelen UDP iznini ekler.
+- Oyun UDP 7770'i kullanır; doluysa 7771, 7772 … (ekrandaki adres hangisiyse o).
+
+KONTROLLER (Ayarlar → Kontroller'den değiştirilebilir)
+- WASD hareket · fare nişan · sol / sağ tık silahın iki saldırısı
+- E / R ek büyüler; E ayrıca markette dükkânı, yakındaki sandığı açar
+- 1 / 2 / 3 ya da fare tekerleği silah (kitap, kılıç, asa; her birinin üç kademesi var, ör. Çırak Kitabı, Rün Kılıcı, Yıldız Asası) · Space kaçınma
+- F can iksiri · G mana iksiri · Tab stat ekranı · I envanter
+- Esc duraklatma menüsü · F3 ağ katmanını açar ya da kapatır (gecikme, indirme, sunucu tick süresi, FPS; ilk açılışta kapalı)
+
+KAYIT VE AYARLAR
+- %USERPROFILE%\AppData\LocalLow\EnesOzbilgin\ElementGuardians altında: saves\ (kayıtlar), settings.json (ayarlar), logs\ (günlükler).
+- Oyun klasörüne hiçbir şey yazılmaz; oyun salt okunur bir klasörden de çalışır.
+
+SORUN GİDERME
+- "Sunucuya bağlanılamadı": iki bilgisayar aynı ağda mı; adres ve port doğru mu; kuran bilgisayarda güvenlik duvarı izni var mı (Oyun Kur ekranındaki uyarıya bakın). İnternetten oynuyorsanız: kuran lobide mi, playit çalışıyor mu, yazılan adres tünelinki mi (lobideki değil)?
+- "Sunucu adresi bulunamadı: …": ad yanlış yazılmış ya da internet yok; adresi kontrol edin ya da kurandan playit'in gösterdiği IP:port'u isteyin.
+- "Sürümler farklı: …": iki bilgisayarda da aynı sürümün zip'ini kullanın.
+- "Sunucu dolu: …": oyun iki kişiliktir.
+- Ekran ya da pencere bozulduysa: settings.json dosyasını silin; oyun varsayılan ayarlarla açılır.
+- Sorun bildirirken logs\ klasörünü ekleyin.
+
+LİSANSLAR: LICENSES\ klasörü (yazı tipleri OFL, FishNet, Newtonsoft.Json; bütün üçüncü taraf dosyalar ASSETS.md'de).
+
+
+ELEMENT GUARDIANS 1.2.1
+=======================
+
+RUNNING
+- Unzip to a folder and double-click ElementGuardians\ElementGuardians.exe. No installer, no admin rights, no other files needed.
+- If Windows says "Windows protected your PC" (SmartScreen): "More info" → "Run anyway". The exe is not signed, so this warning can appear.
+- System: Windows 10/11 64-bit, 8 GB RAM or more, a 2 GB graphics card. If it runs slowly: Settings → Display → Quality: Low.
+- The game starts in Turkish; Settings → Game (Oyun) → Language (Dil) switches to English.
+
+SINGLE PLAYER
+- Main menu → Single player. The game starts its own server in the background; an AI ally takes the second slot.
+- Progress is saved under the player name you type in the main menu. "Continue" goes on where you left off, "New game" starts over.
+
+TWO PLAYERS (SAME NETWORK)
+- Host: Multiplayer → Host a game. The lobby shows the address your friend types (e.g. 192.168.1.20:7770).
+- Join: Multiplayer → Join a game → type the address → Connect.
+- Both pick an element and press Ready; either of you picks the level.
+- In different homes: see PLAYING OVER THE INTERNET below.
+
+PLAYING OVER THE INTERNET (playit.gg)
+- The host makes their computer reachable from the internet with a free playit.gg tunnel. No card, no port forwarding on the router, no VPN, no firewall rule. Your friend opens no account and only types the address.
+- Steps 1–5 are done once; in later games start at step 6.
+1. Host: download the Windows app from playit.gg and install it. Expected: playit opens and shows a page in the browser to link it to an account (if it does not, click the link in the app).
+2. In the browser, open a free account with your e-mail and link the app to it. Expected: no card or school details are asked; the app shows it is linked to your account.
+3. Click the verification link in the e-mail you get. Expected: the account is verified and tunnels can be added.
+4. In the app, "Add a tunnel": type UDP, port 7770. Choosing a location (Premium) is not needed. Expected: the tunnel is listed with "Forwards to this computer, port 7770".
+5. Copy the tunnel's address and send it to your friend: a name (e.g. ornek-ad.ply.gg:12345) or an IP:port (e.g. 203.0.113.7:12345); either works. Expected: your friend has the address. Do not share it with others: while a game is hosted, anyone who knows it can try to join.
+6. Host: Multiplayer → Host a game. Expected: the lobby opens and its addresses end in :7770 (the tunnel forwards to 7770; if another port shows, close the program using 7770 and host again). These addresses are for the same network only; your friend types the tunnel's address.
+7. Join: Multiplayer → Join a game → type the tunnel's address → Connect. Expected: in the lobby within a few seconds, both screens show both players.
+8. When you are done, close the game. The tunnel stays up in the background even with the playit window closed; next time start at step 6. Expected: with the game closed, joining the address shows "Could not connect to the server"; your single-player game cannot be reached through the tunnel.
+- If the tunnel does not work, plan B: a virtual LAN tool such as Radmin VPN, Tailscale or ZeroTier; type the address it gives.
+
+FIREWALL
+- If Windows asks while hosting, choose "Allow" (a private network is enough).
+- The Host a game screen warns when the firewall blocks the game; its "Allow it" button adds an inbound UDP rule with admin approval.
+- The game uses UDP 7770; if that is taken, 7771, 7772 … (whichever the screen shows).
+
+CONTROLS (rebindable in Settings → Controls)
+- WASD move · mouse aim · left / right click the weapon's two attacks
+- E / R extra spells; E also opens the shop at a market and a chest nearby
+- 1 / 2 / 3 or the mouse wheel weapon (book, sword, staff; each in three tiers, e.g. Apprentice's Book, Rune Sword, Star Staff) · Space dash
+- F health potion · G mana potion · Tab stats · I inventory
+- Esc pause menu · F3 turns the network overlay on or off (latency, download, server tick time, FPS; off at first start)
+
+SAVES AND SETTINGS
+- Under %USERPROFILE%\AppData\LocalLow\EnesOzbilgin\ElementGuardians: saves\ (progress), settings.json (settings), logs\ (logs).
+- Nothing is written to the game folder; the game also runs from a read-only folder.
+
+TROUBLESHOOTING
+- "Could not connect to the server": are both computers on the same network; are the address and port right; does the host's firewall allow the game (see the warning on the Host a game screen)? Over the internet: is the host in the lobby, is playit running, is the address the tunnel's (not the lobby's)?
+- "Server address not found: …": the name is mistyped or there is no internet; check the address or ask the host for the IP:port playit shows.
+- "Versions differ: …": use the zip of the same version on both computers.
+- "Server full": the game is for two players.
+- If the screen or window is broken: delete settings.json; the game starts with default settings.
+- When reporting a problem, attach the logs\ folder.
+
+LICENCES: the LICENSES\ folder (fonts under the OFL, FishNet, Newtonsoft.Json; every third-party file is listed in ASSETS.md).

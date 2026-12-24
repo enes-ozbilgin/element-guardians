@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c60c68cc5e42444c5e394ca6260ab7b, type: 3}
+  m_Name: sun.beam_p2
+  m_EditorClassIdentifier: EG.Data::EG.Data.BossAttackAsset
+  Def:
+    Id: 1054
+    Key: sun.beam_p2
+    Telegraph: 1
+    Active: 3
+    Recovery: 1
+    Emitters:
+    - Pattern: 2
+      Aim: 0
+      Delay: 0
+      Count: 1
+      Repeats: 1
+      Interval: 0
+      SpreadDeg: 0
+      AngleStepDeg: 0
+      StartAngleDeg: -65
+      Speed: 0
+      Radius: 0
+      Energy: 0
+      Damage: 0
+      Power: 24
+      Length: 12
+      Width: 1
+      TurnRateDeg: 0
+      RotateDegPerSec: 55
+      Duration: 3
+      Pulse: 0
+      StatusId: 0
+      MinRange: 0
+      Push: 0
+      EnemyIds: 
+    - Pattern: 2
+      Aim: 0
+      Delay: 0
+      Count: 1
+      Repeats: 1
+      Interval: 0
+      SpreadDeg: 0
+      AngleStepDeg: 0
+      StartAngleDeg: 115
+      Speed: 0
+      Radius: 0
+      Energy: 0
+      Damage: 0
+      Power: 24
+      Length: 12
+      Width: 1
+      TurnRateDeg: 0
+      RotateDegPerSec: 55
+      Duration: 3
+      Pulse: 0
+      StatusId: 0
+      MinRange: 0
+      Push: 0
+      EnemyIds: 

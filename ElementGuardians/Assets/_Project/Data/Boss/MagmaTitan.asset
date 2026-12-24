@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7285315045166257c5969131d856e15, type: 3}
+  m_Name: MagmaTitan
+  m_EditorClassIdentifier: EG.Data::EG.Data.BossAsset
+  Def:
+    Id: 1205
+    Key: boss.magma_titan
+    MaxHp: 1800
+    BodyRadius: 1.6
+    TransitionTime: 2
+    VulnerableMultiplier: 1.25
+    IdleGap: 0.7
+    FirstAttackDelay: 2
+    MinTelegraph: 0.6
+    ThreatWindow: 5
+    MaxSameTargetStreak: 2
+    Policy: 4
+    SummonCap: 0
+    Alpha: 0.6
+    W1: 0.5
+    W2: 0.3
+    W3: 0.2
+    Phases:
+    - Attacks: 
+      RecoveryScale: 1
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 3
+      AtFraction: 1
+      Wind: 0
+      Sight: 0
+      LavaSpeed: 0
+      LavaMin: 0
+      LavaDamage: 0
+      Ice: 0
+      MoveSpeed: 2.5
+      PreferredRange: 5
+    - Attacks: 
+      RecoveryScale: 0.85
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 1
+      AtFraction: 0.66
+      Wind: 0
+      Sight: 0
+      LavaSpeed: 0
+      LavaMin: 0
+      LavaDamage: 0
+      Ice: 0
+      MoveSpeed: 2.5
+      PreferredRange: 5
+    - Attacks: 
+      RecoveryScale: 0.75
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 1
+      AtFraction: 0.33
+      Wind: 0
+      Sight: 0
+      LavaSpeed: 0.35
+      LavaMin: 5.5
+      LavaDamage: 12
+      Ice: 0
+      MoveSpeed: 2.5
+      PreferredRange: 5
+    WindPeriod: 0
+    WindTurnDeg: 90
+    WindStartDeg: 0
+  Phases:
+  - Attacks:
+    - {fileID: 11400000, guid: f8304a84a8ca375478d8eba604b7974a, type: 2}
+    - {fileID: 11400000, guid: 656142b60d214924788e444d87661584, type: 2}
+    - {fileID: 11400000, guid: 5216e5d2e27f22145a1cf435c2a3f544, type: 2}
+  - Attacks:
+    - {fileID: 11400000, guid: 45f465201c1d74142806493dd0e603e1, type: 2}
+    - {fileID: 11400000, guid: 67923ad8cc79f2f4ca2c0059339bf007, type: 2}
+    - {fileID: 11400000, guid: ae7ab7ced91c34f4392895fc5d4db037, type: 2}
+  - Attacks:
+    - {fileID: 11400000, guid: 6ebf1b2d25cf25a4887d931626e39507, type: 2}
+    - {fileID: 11400000, guid: 4933f396bd70be446a84f17db4f7b689, type: 2}
+    - {fileID: 11400000, guid: b5a48efa18dbc32469bcd51a1210a691, type: 2}
+  Model: {fileID: 8567109705076424021, guid: ac68e451fd1d5b347baeac5bab5080f7, type: 3}

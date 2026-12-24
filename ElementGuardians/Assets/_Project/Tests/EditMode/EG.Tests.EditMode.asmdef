@@ -1,0 +1,9 @@
+{
+  "name": "EG.Tests.EditMode",
+  "references": ["UnityEngine.TestRunner", "UnityEditor.TestRunner", "EG.Core", "EG.AI", "EG.Data", "EG.Net", "EG.Client", "EG.EditorTools", "EG.ML", "Unity.TextMeshPro", "UnityEngine.UI", "FishNet.Runtime", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

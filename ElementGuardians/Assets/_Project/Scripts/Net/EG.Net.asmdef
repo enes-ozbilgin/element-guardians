@@ -1,0 +1,6 @@
+{
+  "name": "EG.Net",
+  "rootNamespace": "EG.Net",
+  "references": ["EG.Core", "EG.AI", "EG.Data", "EG.ML", "FishNet.Runtime"],
+  "autoReferenced": true
+}

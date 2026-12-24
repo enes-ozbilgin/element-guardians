@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30efac8f71e3a0f4f584c1520cab83ae, type: 3}
+  m_Name: air.ash_cloud
+  m_EditorClassIdentifier:
+  Def:
+    Id: 424
+    Key: air.ash_cloud
+    Element: 4
+    Family: 2
+    ManaCost: 26
+    ManaPerSecond: 0
+    Cooldown: 8
+    Speed: 0
+    Radius: 2.8
+    Range: 9
+    Damage: 5
+    Energy: 0
+    ClashCoefficient: 1
+    Power: 0
+    Width: 0
+    MaxChannel: 0
+    TurnRateDeg: 0
+    Delay: 0.3
+    Duration: 4
+    PulseInterval: 0.5
+    Heal: 0
+    StatusId: 0

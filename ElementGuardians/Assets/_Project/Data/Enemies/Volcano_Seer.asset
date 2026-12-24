@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3e3538165264e4098c0f3c7fd39bbec, type: 3}
+  m_Name: Volcano_Seer
+  m_EditorClassIdentifier: EG.Data::EG.Data.EnemyAsset
+  Def:
+    Id: 852
+    Key: npc.volcano_seer
+    Archetype: 1
+    Element: 1
+    MaxHp: 30
+    Radius: 0.45
+    Speed: 3.4
+    Damage: 5
+    Aggro: 12
+    Leash: 15
+    Windup: 0.7
+    Recovery: 1
+    Reach: 1
+    ArcDeg: 120
+    KeepMin: 6
+    KeepMax: 9
+    ProjectileSpeed: 9
+    ProjectileRadius: 0.3
+    ChargeSpeed: 12
+    ChargeDistance: 7
+    Stun: 1.5
+    Gold: 6
+    Xp: 12
+    HealBoss: 0
+    Drop: 0
+    DropChance: 0
+  Model: {fileID: 4494203077269624178, guid: 27575173aeadc994ea2877b667dfca0a, type: 3}
+  ModelScale: 1

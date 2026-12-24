@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c60c68cc5e42444c5e394ca6260ab7b, type: 3}
+  m_Name: boss.shockwave
+  m_EditorClassIdentifier: 
+  Def:
+    Id: 1013
+    Key: boss.shockwave
+    Telegraph: 1.2
+    Active: 1.6
+    Recovery: 1.2
+    Emitters:
+    - Pattern: 4
+      Aim: 0
+      Delay: 0
+      Count: 1
+      Repeats: 3
+      Interval: 0.6
+      SpreadDeg: 0
+      AngleStepDeg: 0
+      StartAngleDeg: 0
+      Speed: 8
+      Radius: 0
+      Energy: 0
+      Damage: 20
+      Power: 0
+      Length: 0
+      Width: 0.8
+      TurnRateDeg: 0
+      RotateDegPerSec: 0
+      Duration: 0
+      StatusId: 0

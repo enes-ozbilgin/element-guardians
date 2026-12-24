@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30efac8f71e3a0f4f584c1520cab83ae, type: 3}
+  m_Name: earth.crystal_spike
+  m_EditorClassIdentifier: 
+  Def:
+    Id: 323
+    Key: earth.crystal_spike
+    Element: 3
+    Family: 0
+    ManaCost: 18
+    ManaPerSecond: 0
+    Cooldown: 2.5
+    Speed: 14
+    Radius: 0.4
+    Range: 16
+    Damage: 28
+    Energy: 70
+    ClashCoefficient: 1
+    Power: 0
+    Width: 0
+    MaxChannel: 0
+    TurnRateDeg: 0
+    Delay: 0
+    Duration: 0
+    PulseInterval: 0
+    Heal: 0
+    WardKind: 0
+    Durability: 0
+    WallLength: 0
+    WallOffset: 0
+    StatusId: 0
+    SecondaryStatusId: 0

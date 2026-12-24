@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c60c68cc5e42444c5e394ca6260ab7b, type: 3}
+  m_Name: boss.core_beam
+  m_EditorClassIdentifier: 
+  Def:
+    Id: 1002
+    Key: boss.core_beam
+    Telegraph: 1.0
+    Active: 2.5
+    Recovery: 1.5
+    Emitters:
+    - Pattern: 2
+      Aim: 0
+      Delay: 0
+      Count: 1
+      Repeats: 1
+      Interval: 0
+      SpreadDeg: 0
+      AngleStepDeg: 0
+      StartAngleDeg: 0
+      Speed: 0
+      Radius: 0
+      Energy: 0
+      Damage: 0
+      Power: 25
+      Length: 16
+      Width: 0.9
+      TurnRateDeg: 20
+      RotateDegPerSec: 0
+      Duration: 2.5
+      StatusId: 0

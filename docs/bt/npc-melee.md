@@ -1,0 +1,32 @@
+# NPC ağacı: melee
+
+`NpcTrees.Build` kurar. Bekleme süreleri NPC'nin verisinden gelir; örnek veri: `npc.rune_brute`. `Tag` dalı sürerken NPC'nin durumunu (`NpcState`) yazar.
+
+```mermaid
+flowchart TD
+  n0["Selector melee"]
+  n0 --> n1["Sequence look"]
+  n1 --> n2(["Condition no target"])
+  n1 --> n3("Action nearest player")
+  n0 --> n4["Sequence leash"]
+  n4 --> n5(["Condition past leash"])
+  n4 --> n6("Action let go")
+  n4 --> n7{{"Tag Return"}}
+  n7 --> n8["Sequence walk back"]
+  n8 --> n9("Wait turn (1 ticks)")
+  n8 --> n10("Action walk home")
+  n0 --> n11["Sequence lost"]
+  n11 --> n12(["Condition target down"])
+  n11 --> n13("Action nearest player")
+  n0 --> n14["Sequence attack"]
+  n14 --> n15(["Condition in range"])
+  n14 --> n16("Action announce")
+  n14 --> n17{{"Tag Windup"}}
+  n17 --> n18("Wait wait (13 ticks)")
+  n14 --> n19("Action swing")
+  n14 --> n20{{"Tag Recovery"}}
+  n20 --> n21("Wait wait (24 ticks)")
+  n0 --> n22("Action chase")
+```
+
+Kutu: Selector ve Sequence (bellekli: süren çocuk bir sonraki tick'te kaldığı yerden devam eder) ile ReactiveSelector (her tick ilk çocuktan yeniden bakar); altıgen: dekoratör; hap: koşul; yuvarlak köşe: eylem ve bekleme (30 tick = 1 sn). Bu sayfayı `BtDocs.Export` ağacın kodundan üretir; elle düzenlenmez.

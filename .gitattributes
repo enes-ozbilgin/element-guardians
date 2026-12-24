@@ -1,0 +1,3 @@
+# Every file is checked out byte for byte as it was committed (LF and CRLF both occur in this repo).
+# Git for Windows defaults to core.autocrlf=true, which would turn LF into CRLF: Tools/*.sh then fail to run.
+* -text

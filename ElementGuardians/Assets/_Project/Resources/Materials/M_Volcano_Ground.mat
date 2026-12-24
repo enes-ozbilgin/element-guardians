@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Volcano_Ground
+  m_Shader: {fileID: 4800000, guid: 8b975c93622600241b1de00f1ebde580, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _DirtMap:
+        m_Texture: {fileID: 2800000, guid: bcf5f6a9e0e4af244a1707ab605a0995, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DirtNormal:
+        m_Texture: {fileID: 2800000, guid: b7119bcaa50552647889280b244ace04, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassMap:
+        m_Texture: {fileID: 2800000, guid: e7b78359d84a116479a2c92430450ce3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassNormal:
+        m_Texture: {fileID: 2800000, guid: c40e1eecd8e185143a52c5f01999254f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PathMap:
+        m_Texture: {fileID: 2800000, guid: 1347822ebc042a745b363d1d95f80aa3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PathNormal:
+        m_Texture: {fileID: 2800000, guid: ccdba5e300212ed47b1c490dad9febef, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _DirtAmount: 0.25
+    - _DirtSize: 2
+    - _EdgeDarken: 0.35
+    - _EdgeDirt: 0.5
+    - _GrassSize: 3.2
+    - _MacroVariation: 0.25
+    - _NoiseSize: 9
+    - _NormalStrength: 1
+    - _PathSize: 1.8
+    - _PathWorn: 0.45
+    - _Smoothness: 0.08
+    m_Colors:
+    - _DirtTint: {r: 1, g: 1.08, b: 1.2, a: 1}
+    - _GrassTint: {r: 1, g: 1.1448, b: 1.2960001, a: 1}
+    - _PathTint: {r: 1, g: 1.08, b: 1.2, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

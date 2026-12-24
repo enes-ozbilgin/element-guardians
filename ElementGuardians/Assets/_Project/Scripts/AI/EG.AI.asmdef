@@ -1,0 +1,7 @@
+{
+  "name": "EG.AI",
+  "rootNamespace": "EG.AI",
+  "references": ["EG.Core"],
+  "noEngineReferences": true,
+  "autoReferenced": true
+}

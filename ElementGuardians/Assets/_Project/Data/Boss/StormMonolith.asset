@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7285315045166257c5969131d856e15, type: 3}
+  m_Name: StormMonolith
+  m_EditorClassIdentifier: EG.Data::EG.Data.BossAsset
+  Def:
+    Id: 1201
+    Key: boss.storm_monolith
+    MaxHp: 1800
+    BodyRadius: 1.6
+    TransitionTime: 2
+    VulnerableMultiplier: 1.25
+    IdleGap: 0.7
+    FirstAttackDelay: 2
+    MinTelegraph: 0.6
+    ThreatWindow: 5
+    MaxSameTargetStreak: 2
+    Policy: 3
+    SummonCap: 0
+    Alpha: 0.6
+    W1: 0.5
+    W2: 0.3
+    W3: 0.2
+    Phases:
+    - Attacks: 
+      RecoveryScale: 1
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 4
+      AtFraction: 1
+      Wind: 0.8
+      Sight: 0
+      LavaSpeed: 0
+      LavaMin: 0
+      LavaDamage: 0
+      Ice: 0
+    - Attacks: 
+      RecoveryScale: 0.8
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 4
+      AtFraction: 0.5
+      Wind: 1.4
+      Sight: 0
+      LavaSpeed: 0
+      LavaMin: 0
+      LavaDamage: 0
+      Ice: 0
+    WindPeriod: 6
+    WindTurnDeg: 90
+    WindStartDeg: 45
+  Phases:
+  - Attacks:
+    - {fileID: 11400000, guid: 000e5c09edcb01e49b62737b84a4b490, type: 2}
+    - {fileID: 11400000, guid: da5a64ffd1f36954ab52bd9a0d751cc6, type: 2}
+    - {fileID: 11400000, guid: b484b5797b07808408a9cae422bd2e34, type: 2}
+  - Attacks:
+    - {fileID: 11400000, guid: 330566f792ae9dd438c86a92d9fa28ae, type: 2}
+    - {fileID: 11400000, guid: b355f6156d368e34891b5c3f225d0158, type: 2}
+    - {fileID: 11400000, guid: b484b5797b07808408a9cae422bd2e34, type: 2}
+  Model: {fileID: 2669666139222753899, guid: fe31fa813615e1e4e99f13522670c2ce, type: 3}

@@ -1,0 +1,20 @@
+{
+  "name": "EG.Client",
+  "rootNamespace": "EG.Client",
+  "references": [
+    "EG.Core",
+    "EG.AI",
+    "EG.Data",
+    "EG.Net",
+    "FishNet.Runtime",
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime"
+  ],
+  "defineConstraints": [
+    "!UNITY_SERVER"
+  ],
+  "autoReferenced": true
+}

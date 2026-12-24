@@ -1,0 +1,7 @@
+{
+  "name": "EG.EditorTools",
+  "rootNamespace": "EG.EditorTools",
+  "references": ["EG.Core", "EG.AI", "EG.ML", "EG.Data", "EG.Net", "EG.Client", "Unity.TextMeshPro", "FishNet.Runtime", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}

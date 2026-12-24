@@ -1,0 +1,187 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfd2d3dd107d1e8f9394f4300e3e75ed, type: 3}
+  m_Name: ContentRegistry
+  m_EditorClassIdentifier: 
+  Player:
+    MaxPlayers: 2
+    MaxMana: 100
+    ManaRegen: 10
+    Radius: 0.45
+    DashDistance: 4
+    DashDuration: 0.2
+    DashInvulnerable: 0.25
+    DashCooldown: 3
+    StartLoadout: bd02c002c302
+    WeaponSwitchTime: 0.15
+    ReviveDelay: 1
+    ReviveHp: 0.3
+    ReviveInvulnerable: 2
+    RescueRange: 1.5
+    RescueTime: 3
+    Resist:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  Progression:
+    XpBase: 100
+    XpExponent: 1.5
+    LevelCap: 30
+    PointsPerLevel: 2
+    HpPerLevel: 5
+    StrengthMelee: 0.03
+    MagicPower: 0.03
+    VitalityHp: 8
+    AgilityCooldown: 0.01
+    CooldownCutCap: 0.3
+    AgilitySpeed: 0.005
+    LuckCrit: 0.01
+    CritMultiplier: 1.5
+    LuckGold: 0.02
+  Arena:
+    Radius: 11
+    Pillars:
+    - {x: -8.5, y: 6.5, z: 0.8}
+    - {x: 8.5, y: 6.5, z: 0.8}
+    - {x: -4.2, y: 9.8, z: 0.8}
+    - {x: 4.2, y: 9.8, z: 0.8}
+    Spawns:
+    - {x: -3, y: -6}
+    - {x: 3, y: -6}
+    BossPosition: {x: 0, y: 2}
+    Altar: {x: 0, y: -9}
+  Telegraphs:
+    NpcBase: 0.45
+    BossBase: 0.7
+    BaseArea: 4.2
+    Min: 0.35
+    Max: 2
+    Growth: 1.2
+  Boss: {fileID: 11400000, guid: 29ed332395734a0589a7391c5bd7462c, type: 2}
+  Affinity: {fileID: 11400000, guid: 1dcd6a761cda494fb4767a483a0a9679, type: 2}
+  Counters:
+  - {fileID: 11400000, guid: 9a0e3651cd7842fe993a547b7a0f19ad, type: 2}
+  - {fileID: 11400000, guid: 31cbe13082964a72947b24ce4226dd4e, type: 2}
+  - {fileID: 11400000, guid: a8467ea4dc2f4e90b893df6e0a4c8efb, type: 2}
+  - {fileID: 11400000, guid: 77e7e27f9c7342cc908cef23714b5c54, type: 2}
+  Elements:
+  - {fileID: 11400000, guid: d6200d647113875406befc94478bc4a3, type: 2}
+  - {fileID: 11400000, guid: d7584a340e6def8c26cd9804f4e24f14, type: 2}
+  - {fileID: 11400000, guid: 719aea55101fcdb8da69c03dc854932d, type: 2}
+  - {fileID: 11400000, guid: e6f82603b6c257b3359e2c01669e6565, type: 2}
+  Spells:
+  - {fileID: 11400000, guid: bbc574a1d84711d143b02c85163d9cb0, type: 2}
+  - {fileID: 11400000, guid: 079f111bbea6087a7983d63db184f1f1, type: 2}
+  - {fileID: 11400000, guid: 6b9d94c83a1c74531cc137cfacd02fc5, type: 2}
+  - {fileID: 11400000, guid: a9074f4ea6d98544ed59646c8429c0db, type: 2}
+  - {fileID: 11400000, guid: b2f17fe722a70c5874351cce1ee63d9c, type: 2}
+  - {fileID: 11400000, guid: 4f19ecedf1af003059e97e7d75eb7282, type: 2}
+  - {fileID: 11400000, guid: d3af6a21373eaaa3f1dda254632d51eb, type: 2}
+  - {fileID: 11400000, guid: 5ba0f2e8c034b5c02c475036ee33d1b7, type: 2}
+  - {fileID: 11400000, guid: c505b47babd44d8895ad56a9f04b14c4, type: 2}
+  - {fileID: 11400000, guid: 31e0a684834547e79f72b0e23c516879, type: 2}
+  - {fileID: 11400000, guid: 55bd3317a9d346e8969a7f5e1f6fb001, type: 2}
+  - {fileID: 11400000, guid: 45bee790b5d042409181e0973bfdbf28, type: 2}
+  - {fileID: 11400000, guid: c00c846143434907aa46b6fed0fb542e, type: 2}
+  - {fileID: 11400000, guid: 752c1ecbdf854f5da1af3f95d4a9198c, type: 2}
+  - {fileID: 11400000, guid: 840547f0f7b14813969fa597af4b685b, type: 2}
+  - {fileID: 11400000, guid: ef1cb2eca9ad4861b80db667e52c486e, type: 2}
+  - {fileID: 11400000, guid: fd0b04b9290541ff812cdfd3bec7657e, type: 2}
+  - {fileID: 11400000, guid: be2ab7bb5b644eeab5dc726b50ef6f0c, type: 2}
+  - {fileID: 11400000, guid: 02c770b8cb9140e2bb75d35f513e317c, type: 2}
+  - {fileID: 11400000, guid: 70e2f7a78cd64b53be08b0e0cb1ec632, type: 2}
+  - {fileID: 11400000, guid: aaee56025aa448b3886a63b3563c4cc3, type: 2}
+  - {fileID: 11400000, guid: 9673dbbf03a04abcb0840131f858ff94, type: 2}
+  - {fileID: 11400000, guid: e5a57f5faca24532a7aaa61d094024c9, type: 2}
+  - {fileID: 11400000, guid: 024a6039f119440eb3fc086cada4d7a1, type: 2}
+  - {fileID: 11400000, guid: bee4082124784ce7a8560da6dca1d961, type: 2}
+  - {fileID: 11400000, guid: cab42c5dd9f1494aad69ad946ca41025, type: 2}
+  - {fileID: 11400000, guid: 275580a223014abd8608c6bde4f37856, type: 2}
+  - {fileID: 11400000, guid: bda71c4f3cc841dba8b1815c3a7efd6d, type: 2}
+  - {fileID: 11400000, guid: 305d4115a8624d768f4df830171eebe5, type: 2}
+  - {fileID: 11400000, guid: e0ae3b546f434ee5aa0e9bfee2ce6034, type: 2}
+  - {fileID: 11400000, guid: 6fcda27d88db47989bcebdaa614343d0, type: 2}
+  - {fileID: 11400000, guid: 04a0ec3558b34f569a5e6d880fae9c56, type: 2}
+  Statuses:
+  - {fileID: 11400000, guid: a6ea99acac004ba8596dd0b5b8133086, type: 2}
+  - {fileID: 11400000, guid: f688f9cb32973b7acca53e2914623159, type: 2}
+  - {fileID: 11400000, guid: 5e270c8e905cfced18215fbee1740b67, type: 2}
+  - {fileID: 11400000, guid: b07eb547ee17212abcae767a3b84398e, type: 2}
+  Weapons:
+  - {fileID: 11400000, guid: 2f31a72291764b8685c3c93d575c751a, type: 2}
+  - {fileID: 11400000, guid: b82bb53ed4a4417cbfaffe99a7c8c154, type: 2}
+  - {fileID: 11400000, guid: b34220f1735640b6959d81042ed59013, type: 2}
+  - {fileID: 11400000, guid: 8f928dc6259f49a28ff97f2fd27b1d37, type: 2}
+  - {fileID: 11400000, guid: 1263cda7ea804a8f96bb0b60bc2cd9e3, type: 2}
+  - {fileID: 11400000, guid: 58411f3e5ece4f1593194294b3414c55, type: 2}
+  - {fileID: 11400000, guid: cb488b49ac1540b1accae52fc24d649e, type: 2}
+  - {fileID: 11400000, guid: 42823ba96c0e47979d0480e8c2064d26, type: 2}
+  - {fileID: 11400000, guid: a83da831496445d2a7dcdfc40404b27f, type: 2}
+  Enemies:
+  - {fileID: 11400000, guid: 8c4b8e748cf849c78168800cc59e6ef2, type: 2}
+  - {fileID: 11400000, guid: a1688f2836994e519459391b224cd703, type: 2}
+  - {fileID: 11400000, guid: 628f9cbd5e364c9c9c4ee88c5f34ec70, type: 2}
+  - {fileID: 11400000, guid: eedbaabe0a170a24cb7362e84c459675, type: 2}
+  - {fileID: 11400000, guid: 173cf25c066a6e1479d6f412df4d3258, type: 2}
+  - {fileID: 11400000, guid: b3c353c7172e17340991a5f93add0d31, type: 2}
+  - {fileID: 11400000, guid: ee465b7c47fd7c849b561b7a2e1aa029, type: 2}
+  - {fileID: 11400000, guid: d1dc362a49c0c484f8472f8e8404eed8, type: 2}
+  - {fileID: 11400000, guid: 5cdb877ce02976049bf0049f1776d6ae, type: 2}
+  - {fileID: 11400000, guid: 1c2281c3671630148aa7103acee2a333, type: 2}
+  - {fileID: 11400000, guid: 07699f3248085664388a13ba2a7c8b79, type: 2}
+  - {fileID: 11400000, guid: f65b90257c16c1e45a5c54fd46788c5d, type: 2}
+  - {fileID: 11400000, guid: 972df8fd2969e6a44ab14045e57314be, type: 2}
+  - {fileID: 11400000, guid: dc7e2922492b5ef4095f861ab1c24589, type: 2}
+  - {fileID: 11400000, guid: cabaf31ffa4bd1d49b0303f1d2895470, type: 2}
+  - {fileID: 11400000, guid: 0654ea3da9dcac14c93937eb8e12cac1, type: 2}
+  - {fileID: 11400000, guid: 95a1c41503c2b0541b72a7177ecdf732, type: 2}
+  - {fileID: 11400000, guid: 4f30ecb0d82230e4c970d43860ec85af, type: 2}
+  - {fileID: 11400000, guid: 29eaa7f3dfb567c45974d84fb6b1f326, type: 2}
+  - {fileID: 11400000, guid: 035d1ca16b0e727409b2e8bb6706c00c, type: 2}
+  - {fileID: 11400000, guid: c4ff6e42ff9453d4cab5111468d3867a, type: 2}
+  - {fileID: 11400000, guid: 7d24880746ade104babe0987bdb3bc97, type: 2}
+  - {fileID: 11400000, guid: afb9af44b1c7fe147b73f9a552a9aedd, type: 2}
+  - {fileID: 11400000, guid: 4c802473868cceb4d8ae1dc891e26f1f, type: 2}
+  Items:
+  - {fileID: 11400000, guid: 9e5ea1f736a34fc886913abdbd27c3da, type: 2}
+  - {fileID: 11400000, guid: fb65ff86663443a4bc9380d95b779bca, type: 2}
+  - {fileID: 11400000, guid: f5cfaa3c884d41f29bc2cd53db2ad9d6, type: 2}
+  Talismans:
+  - {fileID: 11400000, guid: 185196f551972464aa0a767f556e3150, type: 2}
+  - {fileID: 11400000, guid: 36cc113c5ec2b514a9515e82314484fa, type: 2}
+  - {fileID: 11400000, guid: 6a559fabab8040e46ab38972d5034db5, type: 2}
+  - {fileID: 11400000, guid: 67f34c13277430847929f5759eea6dec, type: 2}
+  - {fileID: 11400000, guid: c52e6b50b69c61d4a9f853897f10c4a8, type: 2}
+  Shops:
+  - {fileID: 11400000, guid: ae4e5ee8957e4a8da2c8ab96b0a56f5c, type: 2}
+  - {fileID: 11400000, guid: 82bc7f520d2d4556b1c73494efbb9a71, type: 2}
+  - {fileID: 11400000, guid: 4c3e4f2d93e94e86ba9f1fe8b5b4da70, type: 2}
+  - {fileID: 11400000, guid: e842693fbe0d46189ebaf57b489de9bf, type: 2}
+  - {fileID: 11400000, guid: aa06baa3642b4f3392bbf15c4deffbd0, type: 2}
+  - {fileID: 11400000, guid: 38b0599e9f164f008509ee94c6f49994, type: 2}
+  SpellSets:
+  - {fileID: 11400000, guid: 1c27d1d1d94543a1bf814034e140920d, type: 2}
+  - {fileID: 11400000, guid: 003304bcd0e84d0e822cd5064c1dad33, type: 2}
+  - {fileID: 11400000, guid: 71f58f47e38c40afa3e418fdd616a95a, type: 2}
+  - {fileID: 11400000, guid: d3c8c6a6b7e84b17b4308c78ab5df3ac, type: 2}
+  - {fileID: 11400000, guid: 795ee337e0b64dea9180001e1d36fb1c, type: 2}
+  Maps:
+  - {fileID: 11400000, guid: 38eb236af9cc393479d56db98b5e4570, type: 2}
+  - {fileID: 11400000, guid: 9235a8461d1be10419173efc039bc8cc, type: 2}
+  - {fileID: 11400000, guid: 21f1a2969dc2b474fa57364e4bbab46b, type: 2}
+  - {fileID: 11400000, guid: a16dd664c08362b42b63dd729ab66d83, type: 2}
+  - {fileID: 11400000, guid: b1c837b5aec47474fa65e81e32ae9cf0, type: 2}
+  ArenaShop: {fileID: 11400000, guid: 82bc7f520d2d4556b1c73494efbb9a71, type: 2}
+  RetiredIds: 

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de74a1860e9252d4ea19ad11dd9d1cd0, type: 3}
+  m_Name: Tundra_Tree
+  m_EditorClassIdentifier: EG.Data::EG.Data.PropAsset
+  Def:
+    Id: 868
+    Key: prop.tundra_tree
+    Radius: 0.45
+    MaxHp: 60
+    GoldChance: 0.25
+    Gold: 3
+    PotionChance: 0.05
+  Model: {fileID: 2321741910452776021, guid: cda45785757924143a817d7fe35b7f15, type: 3}
+  Broken: {fileID: 7576744399805527139, guid: 8f54d5dfc93ebb740b1b029d434ca47a, type: 3}

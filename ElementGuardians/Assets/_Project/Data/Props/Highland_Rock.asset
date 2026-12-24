@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de74a1860e9252d4ea19ad11dd9d1cd0, type: 3}
+  m_Name: Highland_Rock
+  m_EditorClassIdentifier: EG.Data::EG.Data.PropAsset
+  Def:
+    Id: 861
+    Key: prop.highland_rock
+    Radius: 0.8
+    MaxHp: 40
+    GoldChance: 0.35
+    Gold: 4
+    PotionChance: 0.1
+  Model: {fileID: 311576199076413999, guid: 26b6f31d2ff616342a4633cb800d48f1, type: 3}
+  Broken: {fileID: 2242695291217299408, guid: 3836e88a932906146986fa52e198c7a8, type: 3}

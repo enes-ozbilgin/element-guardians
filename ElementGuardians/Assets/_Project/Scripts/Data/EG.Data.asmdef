@@ -1,0 +1,6 @@
+{
+  "name": "EG.Data",
+  "rootNamespace": "EG.Data",
+  "references": ["EG.Core"],
+  "autoReferenced": true
+}

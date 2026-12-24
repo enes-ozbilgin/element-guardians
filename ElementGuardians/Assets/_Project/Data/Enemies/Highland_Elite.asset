@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3e3538165264e4098c0f3c7fd39bbec, type: 3}
+  m_Name: Highland_Elite
+  m_EditorClassIdentifier: EG.Data::EG.Data.EnemyAsset
+  Def:
+    Id: 814
+    Key: npc.highland_elite
+    Archetype: 0
+    Element: 4
+    MaxHp: 150
+    Radius: 0.715
+    Speed: 3.6
+    Damage: 9
+    Aggro: 10
+    Leash: 15
+    Windup: 0.6
+    Recovery: 0.8
+    Reach: 1
+    ArcDeg: 120
+    KeepMin: 6
+    KeepMax: 9
+    ProjectileSpeed: 9
+    ProjectileRadius: 0.3
+    ChargeSpeed: 12
+    ChargeDistance: 7
+    Stun: 1.5
+    Gold: 20
+    Xp: 40
+    HealBoss: 0
+    Drop: 705
+    DropChance: 0.3
+  Model: {fileID: 5063989835374369853, guid: 1d1e420d85119c54799aaf7210fc94af, type: 3}
+  ModelScale: 1.3

@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7285315045166257c5969131d856e15, type: 3}
+  m_Name: RootGuardian
+  m_EditorClassIdentifier: EG.Data::EG.Data.BossAsset
+  Def:
+    Id: 1202
+    Key: boss.root_guardian
+    MaxHp: 1800
+    BodyRadius: 1.6
+    TransitionTime: 2
+    VulnerableMultiplier: 1.25
+    IdleGap: 0.7
+    FirstAttackDelay: 2
+    MinTelegraph: 0.6
+    ThreatWindow: 5
+    MaxSameTargetStreak: 2
+    Policy: 3
+    SummonCap: 5
+    Alpha: 0.6
+    W1: 0.5
+    W2: 0.3
+    W3: 0.2
+    Phases:
+    - Attacks: 
+      RecoveryScale: 1
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 3
+      AtFraction: 1
+      Wind: 0
+      Sight: 0
+      LavaSpeed: 0
+      LavaMin: 0
+      LavaDamage: 0
+      Ice: 0
+      MoveSpeed: 1.5
+      PreferredRange: 5
+    - Attacks: 
+      RecoveryScale: 0.8
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 3
+      AtFraction: 0.5
+      Wind: 0
+      Sight: 0
+      LavaSpeed: 0
+      LavaMin: 0
+      LavaDamage: 0
+      Ice: 0
+      MoveSpeed: 1.5
+      PreferredRange: 5
+    WindPeriod: 0
+    WindTurnDeg: 90
+    WindStartDeg: 0
+  Phases:
+  - Attacks:
+    - {fileID: 11400000, guid: 099362b9473d05e47b1651c302603d55, type: 2}
+    - {fileID: 11400000, guid: ed7c59372d740d24c8ee31537f61d9b7, type: 2}
+    - {fileID: 11400000, guid: af257dc217cd8da4384502cc192e06e9, type: 2}
+  - Attacks:
+    - {fileID: 11400000, guid: 58aa97cd78d11e0468c74af477f7d923, type: 2}
+    - {fileID: 11400000, guid: 6eab8da5519235243a71acbc63b32a59, type: 2}
+    - {fileID: 11400000, guid: 132eea3a22af8da44ab615b570ca0e7b, type: 2}
+  Model: {fileID: 1733993316396565088, guid: febedb6ab970d364d8c7597eeed1c6d0, type: 3}

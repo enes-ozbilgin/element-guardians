@@ -1,0 +1,97 @@
+{
+  "featureVersion": 1,
+  "inputDim": 35,
+  "outputDim": 13,
+  "hidden": [
+    64,
+    64
+  ],
+  "input": "context",
+  "output": "reward",
+  "opset": 17,
+  "arms": [
+    {
+      "id": 1071,
+      "key": "magma.meteors",
+      "counter": false
+    },
+    {
+      "id": 1072,
+      "key": "magma.pools",
+      "counter": false
+    },
+    {
+      "id": 1073,
+      "key": "magma.blast",
+      "counter": false
+    },
+    {
+      "id": 1074,
+      "key": "magma.meteors_p2",
+      "counter": false
+    },
+    {
+      "id": 1075,
+      "key": "magma.pools_p2",
+      "counter": false
+    },
+    {
+      "id": 1076,
+      "key": "magma.blast_p2",
+      "counter": false
+    },
+    {
+      "id": 1077,
+      "key": "magma.meteors_p3",
+      "counter": false
+    },
+    {
+      "id": 1078,
+      "key": "magma.pools_p3",
+      "counter": false
+    },
+    {
+      "id": 1079,
+      "key": "magma.blast_p3",
+      "counter": false
+    },
+    {
+      "id": 1021,
+      "key": "counter.quake_wave",
+      "counter": true
+    },
+    {
+      "id": 1022,
+      "key": "counter.vortex",
+      "counter": true
+    },
+    {
+      "id": 1023,
+      "key": "counter.mirror",
+      "counter": true
+    },
+    {
+      "id": 1024,
+      "key": "counter.prism",
+      "counter": true
+    }
+  ],
+  "seed": 1,
+  "onnxSha256": "d5c18336d216a704cac1b2bdebe2dc56a6cc38c1d65abbe4026da532c7eab31f",
+  "dataSha256": "5f780a5f5221ac6fb1a5dd52c7628b461a24bb5f4825e2d2be06e6a146fc94f4",
+  "rows": {
+    "train": 55729,
+    "validation": 13931,
+    "heldOut": 30370
+  },
+  "heldOutStyle": "Beam",
+  "loss": {
+    "train": 0.008142796345055103,
+    "validation": 0.008884215727448463,
+    "baselineValidation": 0.012554575689136982,
+    "ratio": 0.7076476296316133,
+    "bestEpoch": 19,
+    "epochs": 35
+  },
+  "onnxVsTorchMaxError": 0.0
+}

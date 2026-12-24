@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99f14009925b4e8286068ac9293063fe, type: 3}
+  m_Name: book.t2
+  m_EditorClassIdentifier:
+  Def:
+    Id: 702
+    Key: book.t2
+    Kind: 0
+    Tier: 2
+    LeftSpell: 0
+    RightSpell: 0
+    TierMultiplier: 1.2

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ba8176bc06e96b4c93150e93826425c, type: 3}
+  m_Name: Highland
+  m_EditorClassIdentifier: EG.Data::EG.Data.BiomeAsset
+  Key: biome.highland
+  Rune: {r: 0.35, g: 1, b: 0.82, a: 1}
+  RuneIntensity: 3.2
+  Stone: {r: 0.86, g: 0.87, b: 0.84, a: 1}
+  Moss: {r: 0.5, g: 0.62, b: 0.37, a: 1}
+  Bark: {r: 0.34, g: 0.26, b: 0.2, a: 1}
+  Leaf: {r: 0.34, g: 0.5, b: 0.3, a: 1}
+  Wood: {r: 0.46, g: 0.32, b: 0.2, a: 1}
+  Metal: {r: 0.66, g: 0.52, b: 0.32, a: 1}
+  Glow: {r: 0.35, g: 1, b: 0.82, a: 1}
+  AmbientSky: {r: 0.58, g: 0.68, b: 0.8, a: 1}
+  AmbientEquator: {r: 0.46, g: 0.52, b: 0.48, a: 1}
+  AmbientGround: {r: 0.22, g: 0.24, b: 0.2, a: 1}
+  Fog: {r: 0.7, g: 0.8, b: 0.88, a: 1}
+  Sun: {r: 1, g: 0.95, b: 0.86, a: 1}
+  SunIntensity: 1.6
+  SunAngles: {x: 50, y: -36}
+  FogStart: 38
+  FogEnd: 76
+  Exposure: 0.38
+  Contrast: 15
+  Saturation: 4
+  Filter: {r: 1, g: 1, b: 1, a: 1}
+  ShadowTint: {r: 0.42, g: 0.5, b: 0.6, a: 1}
+  HighlightTint: {r: 0.56, g: 0.52, b: 0.46, a: 1}
+  Bloom: 0.7
+  BloomThreshold: 1
+  Vignette: 0.25
+  Fall: {r: 1, g: 0.97, b: 0.85, a: 0.9}
+  FallRate: 30
+  FallSpeed: 0.12
+  FallSize: 0.2

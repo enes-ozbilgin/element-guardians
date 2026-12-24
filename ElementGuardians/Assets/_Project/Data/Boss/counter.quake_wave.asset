@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c60c68cc5e42444c5e394ca6260ab7b, type: 3}
+  m_Name: counter.quake_wave
+  m_EditorClassIdentifier: 
+  Def:
+    Id: 1021
+    Key: counter.quake_wave
+    Telegraph: 0.8
+    Active: 0.2
+    Recovery: 1.0
+    Emitters:
+    - Pattern: 5
+      Aim: 0
+      Delay: 0
+      Count: 1
+      Repeats: 1
+      Interval: 0
+      SpreadDeg: 0
+      AngleStepDeg: 0
+      StartAngleDeg: 0
+      Speed: 0
+      Radius: 3.5
+      Energy: 0
+      Damage: 15
+      Power: 0
+      Length: 0
+      Width: 0
+      TurnRateDeg: 0
+      RotateDegPerSec: 0
+      Duration: 0.35
+      StatusId: 0
+      MinRange: 0
+      Push: 6

@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7285315045166257c5969131d856e15, type: 3}
+  m_Name: boss.ancient_guardian
+  m_EditorClassIdentifier: 
+  Def:
+    MaxHp: 1800
+    BodyRadius: 1.6
+    TransitionTime: 2
+    VulnerableMultiplier: 1.25
+    IdleGap: 0.6
+    FirstAttackDelay: 2
+    MinTelegraph: 0.6
+    ThreatWindow: 5
+    MaxSameTargetStreak: 2
+    Policy: 1
+    Alpha: 0.25
+    W1: 0.5
+    W2: 0.3
+    W3: 0.2
+    Phases:
+    - Attacks: []
+      RecoveryScale: 1
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 0.8
+      - 1.2
+      - 1
+      Element: 5
+      AtFraction: 1
+    - Attacks: []
+      RecoveryScale: 0.75
+      Resist:
+      - 1
+      - 1.2
+      - 1
+      - 1
+      - 0.9
+      - 1
+      Element: 5
+      AtFraction: 0.5
+  Phases:
+  - Attacks:
+    - {fileID: 11400000, guid: 7f25b5d632873930f49fa49a8f5470d4, type: 2}
+    - {fileID: 11400000, guid: 3f45fb2e45efac95ec5053d3f3df5ba9, type: 2}
+    - {fileID: 11400000, guid: ecf04d8d476609ebb00192f37cbe6e94, type: 2}
+  - Attacks:
+    - {fileID: 11400000, guid: 300af9b79bf5937d51e7f4a42a392d5f, type: 2}
+    - {fileID: 11400000, guid: d84b0da198568dcec4eb86b6538fc667, type: 2}
+    - {fileID: 11400000, guid: 694e34e27f4bebda0bf6e6cc79060c6d, type: 2}

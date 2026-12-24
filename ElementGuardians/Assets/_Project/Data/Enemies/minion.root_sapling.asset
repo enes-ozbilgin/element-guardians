@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3e3538165264e4098c0f3c7fd39bbec, type: 3}
+  m_Name: minion.root_sapling
+  m_EditorClassIdentifier: EG.Data::EG.Data.EnemyAsset
+  Def:
+    Id: 829
+    Key: minion.root_sapling
+    Archetype: 0
+    Element: 3
+    MaxHp: 60
+    Radius: 0.45
+    Speed: 0
+    Damage: 0
+    Aggro: 0
+    Leash: 15
+    Windup: 0.6
+    Recovery: 0.8
+    Reach: 1
+    ArcDeg: 120
+    Lunge: 0
+    KeepMin: 6
+    KeepMax: 9
+    ProjectileSpeed: 9
+    ProjectileRadius: 0.3
+    ChargeSpeed: 12
+    ChargeDistance: 7
+    Stun: 1.5
+    Gold: 1
+    Xp: 6
+    HealBoss: 10
+  Model: {fileID: 2740812926757090619, guid: 2d6e99d4bfda70e4d881e44afce6438c, type: 3}

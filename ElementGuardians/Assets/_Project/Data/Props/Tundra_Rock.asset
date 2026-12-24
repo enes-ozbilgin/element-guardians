@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de74a1860e9252d4ea19ad11dd9d1cd0, type: 3}
+  m_Name: Tundra_Rock
+  m_EditorClassIdentifier: EG.Data::EG.Data.PropAsset
+  Def:
+    Id: 867
+    Key: prop.tundra_rock
+    Radius: 0.8
+    MaxHp: 40
+    GoldChance: 0.35
+    Gold: 4
+    PotionChance: 0.1
+  Model: {fileID: 1474978140935701972, guid: 722e01fab7f513c41a7fce6c530bdaaf, type: 3}
+  Broken: {fileID: 8341671573494015029, guid: 2f1fd13d86666d04595f529800431e6b, type: 3}

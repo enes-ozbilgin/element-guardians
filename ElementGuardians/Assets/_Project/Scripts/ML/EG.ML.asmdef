@@ -1,0 +1,6 @@
+{
+  "name": "EG.ML",
+  "rootNamespace": "EG.ML",
+  "references": ["EG.Core", "EG.AI", "Unity.InferenceEngine"],
+  "autoReferenced": true
+}

@@ -1,0 +1,20 @@
+# Unity
+ElementGuardians/[Ll]ibrary/
+ElementGuardians/[Tt]emp/
+ElementGuardians/[Oo]bj/
+ElementGuardians/[Ll]ogs/
+ElementGuardians/[Uu]ser[Ss]ettings/
+ElementGuardians/*.csproj
+ElementGuardians/*.sln
+ElementGuardians/.vs/
+# Build outputs, reports, logs
+Build/
+# Vendor package archives (imported into the project)
+*.unitypackage
+# Blender intermediates
+*.blend1
+__pycache__/
+ElementGuardians/*.slnx
+ElementGuardians/.vsconfig
+# Saves a test server writes beside the project
+ElementGuardians/saves/

@@ -1,0 +1,3 @@
+# Python packages of the ML tools, next to PyTorch 2.12 (SPEC-v3 §13). Install: pip install -r Tools/ml/requirements.txt
+onnx==1.23.2          # writing and checking the exported model
+onnxruntime==1.32.0   # running the exported model as a second opinion on PyTorch's numbers

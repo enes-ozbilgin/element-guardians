@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de74a1860e9252d4ea19ad11dd9d1cd0, type: 3}
+  m_Name: Volcano_Tree
+  m_EditorClassIdentifier: EG.Data::EG.Data.PropAsset
+  Def:
+    Id: 870
+    Key: prop.volcano_tree
+    Radius: 0.45
+    MaxHp: 60
+    GoldChance: 0.25
+    Gold: 3
+    PotionChance: 0.05
+  Model: {fileID: 5310021278470917615, guid: 0f5407f225fae0f4f96c10d6da22be27, type: 3}
+  Broken: {fileID: 6781512736306549644, guid: 29cf839fad4caed4294fceafeba9315c, type: 3}

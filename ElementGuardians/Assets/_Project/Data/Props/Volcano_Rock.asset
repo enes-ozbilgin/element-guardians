@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de74a1860e9252d4ea19ad11dd9d1cd0, type: 3}
+  m_Name: Volcano_Rock
+  m_EditorClassIdentifier: EG.Data::EG.Data.PropAsset
+  Def:
+    Id: 869
+    Key: prop.volcano_rock
+    Radius: 0.8
+    MaxHp: 40
+    GoldChance: 0.35
+    Gold: 4
+    PotionChance: 0.1
+  Model: {fileID: 6726700079064739547, guid: 92df16e56899d0e48ad149c7b59e8a3d, type: 3}
+  Broken: {fileID: 217520560801273164, guid: c89c322b37a7d3145ac474923ea4591d, type: 3}

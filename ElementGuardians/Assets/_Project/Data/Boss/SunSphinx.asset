@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7285315045166257c5969131d856e15, type: 3}
+  m_Name: SunSphinx
+  m_EditorClassIdentifier: EG.Data::EG.Data.BossAsset
+  Def:
+    Id: 1203
+    Key: boss.sun_sphinx
+    MaxHp: 1800
+    BodyRadius: 1.6
+    TransitionTime: 2
+    VulnerableMultiplier: 1.25
+    IdleGap: 0.7
+    FirstAttackDelay: 2
+    MinTelegraph: 0.6
+    ThreatWindow: 5
+    MaxSameTargetStreak: 2
+    Policy: 3
+    SummonCap: 0
+    Alpha: 0.6
+    W1: 0.5
+    W2: 0.3
+    W3: 0.2
+    Phases:
+    - Attacks: 
+      RecoveryScale: 1
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 1
+      AtFraction: 1
+      Wind: 0
+      Sight: 0
+      LavaSpeed: 0
+      LavaMin: 0
+      LavaDamage: 0
+      Ice: 0
+      MoveSpeed: 0
+      PreferredRange: 3
+    - Attacks: 
+      RecoveryScale: 0.8
+      Resist:
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      Element: 1
+      AtFraction: 0.5
+      Wind: 0
+      Sight: 6.5
+      LavaSpeed: 0
+      LavaMin: 0
+      LavaDamage: 0
+      Ice: 0
+      MoveSpeed: 0
+      PreferredRange: 3
+    WindPeriod: 0
+    WindTurnDeg: 90
+    WindStartDeg: 0
+  Phases:
+  - Attacks:
+    - {fileID: 11400000, guid: 4f2bb1eb0c0b98946b0721c308600fdd, type: 2}
+    - {fileID: 11400000, guid: 4a181d95fea853647b55719652918f00, type: 2}
+    - {fileID: 11400000, guid: 11915333773ba0d4483a8a27a22179f7, type: 2}
+  - Attacks:
+    - {fileID: 11400000, guid: 2c4866de5c3d9f34289e091d930e6cc7, type: 2}
+    - {fileID: 11400000, guid: ac22f4605ac75e640a7c60dc727eca29, type: 2}
+    - {fileID: 11400000, guid: af2fa83ac07acb0448fea5cd358eb2ad, type: 2}
+  Model: {fileID: 1723211360600883292, guid: b61b16f2ad7efa44b8db7528bc66865d, type: 3}
