@@ -100,7 +100,7 @@ The EditMode suite has 1148 tests: combat rules, the element matrix, prediction,
 - Enes Utku Selbes
 - Enes Emin Özbilgin
 
-Advisor: Dr. Göksel Biricik (Asst. Prof.), Yıldız Technical University, Department of Computer Engineering. Graduation project.
+Advisor: Assoc. Prof. Dr. Göksel Biricik, Yıldız Technical University, Department of Computer Engineering. Graduation project.
 
 ## License
 
