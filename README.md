@@ -2,7 +2,7 @@
 
 A two-player, **server-authoritative** 2.5D co-op action game made with Unity 6.3 LTS and FishNet. Two mages fight through a five-biome campaign: Windy Highland, Ancient Forest, Sand Desert, Snowy Tundra and Volcano. Each biome is a corridor level with enemy encounters, hidden treasure chests and a market shrine, and ends in a boss arena. One person can also play alone with an AI ally.
 
-Current version: **1.2.1**, for Windows 10/11 (64-bit). The game starts in Turkish; Settings → Game (Oyun) → Language (Dil) switches it to English.
+Current version: **1.2.1**, for Windows 10/11 (64-bit). The game supports both Turkish and English. Turkish is set as the default language. Settings → Game (Oyun) → Language (Dil) switches it to English.
 
 | | |
 |---|---|
